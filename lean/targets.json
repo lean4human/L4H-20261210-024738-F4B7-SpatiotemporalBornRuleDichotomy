@@ -24,6 +24,30 @@
           "value": "该等价关系刻画哪些初态与信道的组合能用同一个算符的迹配对表示所有投影测量下的顺序结果概率。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension one is included on either side. The input state is forced to be maximally mixed at d = 1. At e = 1 trace preservation forces the channel to be the trace map, which prepares the unique scalar state.",
+        "correspondence": {
+          "conclusion": "For each state and channel, one joint matrix gives the trace equality for every pair of projectors exactly when the input is maximally mixed or the channel prepares one fixed state scaled by the trace of every input matrix.",
+          "correspondence": "A projective outcome is a self-adjoint idempotent. Every nontrivial such projector can occur in a binary projective measurement with its complement, and the identity is a trivial measurement outcome. A zero outcome has zero in both trace expressions.",
+          "definitions": "Section II defines the finite operator algebras, quantum channels and the sequential LvN distribution. The target uses matrix algebras, star projections, tensor products of matrices and the ordinary trace in finite bases.",
+          "hypotheses": "The input and output dimensions are independently positive. The initial matrix is positive semidefinite with trace one and the complex linear channel preserves trace and is positive under every finite amplification.",
+          "reviewer": "site-review-thX5qLnkFZyg-cQ7DBxyEDJZYXVK9-bF5ZKwj5z-vU4",
+          "scope": "The frozen equivalence pairs the paper’s known sufficient direction with its open necessity in arbitrary finite dimensions. The two-time existence question is about each fixed state–channel pair.",
+          "source_statement": "In arXiv:2507.16919v2 §VI, p. 9, the final paragraph asks whether the two sufficient cases are also necessary in arbitrary finite dimensions. Equation (15) on p. 8 defines the existence property."
+        },
+        "dependencies": "The frozen target imports Mathlib for complex matrices, positive semidefiniteness, linear maps and Kronecker products. The pinned TrureTuring theorem supplies the complete equivalence for the proposed proof.",
+        "domains": "Matrices act on complex finite-dimensional Hilbert spaces represented by Fin d and Fin e. The joint operator uses the product index Fin d × Fin e. The input algebra for the channel is the whole complex matrix space.",
+        "evidence": {
+          "audit_sha256": "8d18fdbd752a5b27d769bc7d1dc33b53fa11d03cdde479d6fea6a672b336f6e2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c2b4a1fa30d38c161962a17ac6b3fdbfd0010a0c9b070f3da92ec21f86e20c5c"
+        },
+        "nonvacuity": "The normalized identity is a density matrix in every positive dimension. The identity map in equal dimensions and fixed-state discard-and-prepare maps in arbitrary positive dimensions provide admissible channels.",
+        "preparer": "site-publication-9c3eee054ec444a85dc7bd51508b0aa8399c7c5f",
+        "reviewer": "site-review-thX5qLnkFZyg-cQ7DBxyEDJZYXVK9-bF5ZKwj5z-vU4",
+        "source_sha256": "eab0a0da13847ab491f934c395c526ed307009de9b6b04e59126cf91ab0bd329",
+        "target_digest": "ab3dcb4ff46ceb01a61a101e1264b0714705f8f9e12ec6734b5f20b99432448c"
+      },
       "source": {
         "authors": [
           "James Fullwood",
@@ -36,7 +60,7 @@
         "revision": "9c3eee054ec444a85dc7bd51508b0aa8399c7c5f",
         "sha256": "eab0a0da13847ab491f934c395c526ed307009de9b6b04e59126cf91ab0bd329"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ab3dcb4ff46ceb01a61a101e1264b0714705f8f9e12ec6734b5f20b99432448c"
     }
   }
