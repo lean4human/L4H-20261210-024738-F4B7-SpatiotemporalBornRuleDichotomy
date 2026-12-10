@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-024738-F4B7-SpatiotemporalBornRuleDichotomy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each such pair $(\\rho,\\mathcal E)$, does there exist a single matrix $W\\in M_{de}(\\mathbb C)$ such that for every orthogonal projection $P\\in M_d(\\mathbb C)$ and every orthogonal projection $Q\\in M_e(\\mathbb C)$,\n\n$$\n\\operatorname{Tr}\\bigl[W(P\\otimes Q)\\bigr]\n=\\operatorname{Tr}\\bigl[\\mathcal E(P\\rho P)\\,Q\\bigr],\n$$\n\nif and only if at least one of the following holds?\n\n- The input state is maximally mixed, $\\rho=I_d/d$.\n- The channel is discard-and-prepare. There is a single $\\sigma\\in M_e(\\mathbb C)$ with $\\sigma\\succeq 0$ and $\\operatorname{Tr}\\sigma=1$ such that $\\mathcal E(X)=\\operatorname{Tr}(X)\\,\\sigma$ for every $X\\in M_d(\\mathbb C)$.",
+          "title": "When does the Lüders–von Neumann distribution admit a spatiotemporal Born rule?",
+          "value": "The equivalence would classify the state–channel pairs for which the sequential outcome probabilities are trace pairings with one operator, uniformly across all projective measurements."
+        },
+        "zh": {
+          "statement": "对每个这样的 $(\\rho,\\mathcal E)$，是否恰好在下列至少一个条件成立时，存在同一个矩阵 $W\\in M_{de}(\\mathbb C)$，使得对每个正交投影 $P\\in M_d(\\mathbb C)$ 和每个正交投影 $Q\\in M_e(\\mathbb C)$ 都有\n\n$$\n\\operatorname{Tr}\\bigl[W(P\\otimes Q)\\bigr]\n=\\operatorname{Tr}\\bigl[\\mathcal E(P\\rho P)\\,Q\\bigr]?\n$$\n\n- 输入态为最大混态，即 $\\rho=I_d/d$。\n- 信道丢弃输入并制备固定态。存在同一个 $\\sigma\\in M_e(\\mathbb C)$，满足 $\\sigma\\succeq 0$ 及 $\\operatorname{Tr}\\sigma=1$，且对每个 $X\\in M_d(\\mathbb C)$ 都有 $\\mathcal E(X)=\\operatorname{Tr}(X)\\,\\sigma$。",
+          "title": "吕德斯–冯·诺依曼分布何时满足时空玻恩规则？",
+          "value": "该等价关系刻画哪些初态与信道的组合能用同一个算符的迹配对表示所有投影测量下的顺序结果概率。"
+        }
+      },
+      "source": {
+        "authors": [
+          "James Fullwood",
+          "Zhihao Ma",
+          "Zhen Wu"
+        ],
+        "locator": "arXiv:2507.16919v2. §VI, p. 9, left column, final paragraph beginning “As the each of the conditions of Theorem 3 is highly restrictive,” from “It is then natural to ask whether” to “we leave it as an open question.” The representation in the question is §VI, Eq. (15), p. 8.",
+        "path": "README.md",
+        "prior_credit": "Fullwood, Ma and Wu establish sufficiency via Proposition 1(ii)–(iii) and Theorem 3, and state that necessity is straightforward for a single-qubit input. They leave general finite-dimensional necessity open in §VI. The fixed TrureTuring theorem SpatiotemporalBornRuleDichotomy.result proves the full equivalence.",
+        "revision": "9c3eee054ec444a85dc7bd51508b0aa8399c7c5f",
+        "sha256": "eab0a0da13847ab491f934c395c526ed307009de9b6b04e59126cf91ab0bd329"
+      },
+      "state": "preparing",
+      "target_digest": "ab3dcb4ff46ceb01a61a101e1264b0714705f8f9e12ec6734b5f20b99432448c"
+    }
+  }
 }
