@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is covered independently on the input side and on the output side. Either zero dimension makes the hypotheses unavailable.",
+      "clause": "finite-domains",
+      "conclusion": "For each such dimension pair the target asks for a representation criterion for every admissible state and channel.",
+      "definitions": "Fin d and Fin e provide standard finite indices for the two full complex operator algebras in §II.",
+      "dependencies": "The matrix, finite index and complex linear map types are supplied by Mathlib.",
+      "hypotheses": "The inequalities 1 ≤ d and 1 ≤ e impose positive dimensions and provide the nonzero denominators or traces associated with dimension.",
+      "nonvacuity": "A normalized identity is available in each positive input dimension and replacement channels give examples for any pair of positive dimensions.",
+      "quantifiers": "Both dimensions are universally and independently quantified, followed by the input matrix and channel of those sizes.",
+      "scope_and_credit": "The two finite Hilbert spaces are introduced separately in §II and the open question concerns arbitrary dimensions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The state may have zero eigenvalues. At dimension one the trace condition fixes its only entry to one.",
+      "clause": "input-density",
+      "conclusion": "The initial state in the trace expression and the maximally mixed alternative is the same density matrix.",
+      "definitions": "A density matrix is an element of the input algebra with positive semidefiniteness and trace exactly one.",
+      "dependencies": "Mathlib gives matrix positive semidefiniteness and an ordinary complex-valued trace.",
+      "hypotheses": "The two conjuncts of IsDensity agree with the positive semidefinite and unit-trace assumptions in the manuscript.",
+      "nonvacuity": "The normalized identity satisfies both requirements for every positive input dimension. Rank-one states supply further examples.",
+      "quantifiers": "The state rho is universally quantified once for each pair of dimensions and held fixed through both directions.",
+      "scope_and_credit": "Section II uses the standard density-operator state space S(A) and does not require a faithful input state.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The ancilla of dimension one tests ordinary positivity. The dimension-zero amplification acts on empty matrices and adds a trivial condition.",
+      "clause": "quantum-channel",
+      "conclusion": "The very same channel is applied to the sandwiched state and is tested for discard-and-prepare on the right.",
+      "definitions": "MatrixMap is linear over the coefficient field, and kron forms the tensor product of maps in the product basis by reindexing the tensor bases of matrix units.",
+      "dependencies": "The target uses Mathlib linear-map tensor products and matrix reindexing to implement amplification.",
+      "hypotheses": "CPTP includes positivity of each tensor amplification and the trace equality on all input matrices.",
+      "nonvacuity": "The identity in equal dimensions is CPTP. Fixed-state replacement maps built from finite matrix units give CPTP maps also in unequal dimensions.",
+      "quantifiers": "The complex linear map is fixed for a given state–channel pair. Complete positivity ranges over every finite ancillary dimension and trace preservation over every input matrix.",
+      "scope_and_credit": "The paper fixes a channel from the input algebra to the output algebra in §II and Eq. (15). The matrix formula spells out its channel hypothesis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A projector other than zero and the identity can be included with its complement. The identity is a trivial measurement outcome and zero makes both sides vanish.",
+      "clause": "projective-outcomes",
+      "conclusion": "The trace equality covers each outcome pair of every two-point projective measurement scenario.",
+      "definitions": "IsStarProjection requires idempotence and invariance under star, which is conjugate transpose for these complex square matrices.",
+      "dependencies": "Mathlib supplies the notion of a star projection on a matrix star algebra.",
+      "hypotheses": "The projection conditions constrain the two measurement outcomes. The density and channel assumptions constrain the fixed pair.",
+      "nonvacuity": "The identity projection is present on each space, and a normalized ray gives another projection in dimensions greater than one.",
+      "quantifiers": "The two projected outcomes range independently over their corresponding input and output matrix algebras.",
+      "scope_and_credit": "Section II Definition 1 and §VI Eq. (15) use outcomes of projective measurements. The projector and its complement show the converse coverage.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity pair gives trace W = 1 under the state and trace-preserving hypotheses. Any projection equal to zero gives zero on both sides.",
+      "clause": "universal-trace-representation",
+      "conclusion": "The equation pairs W with P ⊗ Q and equates that trace to the trace of the final measured, evolved and sandwiched initial state.",
+      "definitions": "The product basis gives a de-by-de joint matrix, and the Kronecker product P ⊗ Q acts on that same product space.",
+      "dependencies": "Matrix multiplication fixes the order P rho P and keeps Q on the output. The matrix trace gives the sequential probability in Eq. (5).",
+      "hypotheses": "P and Q are self-adjoint idempotents and the fixed input state and channel satisfy the hypotheses of the main target.",
+      "nonvacuity": "When d = e = 1, the scalar state, scalar identity map and W = 1 give the trace relation for every scalar projection.",
+      "quantifiers": "One W is existentially quantified for the fixed state and channel before the universal quantification over all P and Q.",
+      "scope_and_credit": "Section VI Eq. (15) is the source for the universal trace representation. Theorem 3 gives further consequences including uniqueness for an existing representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For d = 1 the only trace-one matrix is I_1, so this alternative already holds.",
+      "clause": "maximally-mixed",
+      "conclusion": "This equality is one sufficient case and is one of the two possibilities in the necessary disjunction.",
+      "definitions": "The scalar 1 / (d : ℂ) multiplies the identity matrix on the input space to give the usual maximally mixed state.",
+      "dependencies": "The dimension cast, complex scalar multiplication, and matrix identity are standard Mathlib operations.",
+      "hypotheses": "The assumption 1 ≤ d makes the scalar well-defined with a nonzero denominator. Trace one uses the ordinary trace on the input algebra.",
+      "nonvacuity": "The normalized identity itself is an admissible state. At every d = e ≥ 1 it can be paired with the identity channel.",
+      "quantifiers": "The equality applies to the fixed input rho of size d in the left disjunct, for all input and output dimensions under consideration.",
+      "scope_and_credit": "Proposition 1(ii) establishes vanishing disturbance for the maximally mixed state, which §VI uses with Theorem 3 for sufficiency.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When e = 1, trace preservation gives the defining formula with the sole trace-one scalar state. Traceless inputs are sent to zero.",
+      "clause": "discard-and-prepare",
+      "conclusion": "The map equality gives the second sufficient case and the second alternative in the necessary disjunction.",
+      "definitions": "The witness is a density matrix in the output algebra. The map gives the ordinary input trace multiplied by that one output matrix.",
+      "dependencies": "The target reuses IsDensity for the output witness and Mathlib scalar multiplication for multiplication by the trace.",
+      "hypotheses": "Sigma is positive semidefinite and has trace one. The map equality ranges over the full input algebra.",
+      "nonvacuity": "A rank-one output state gives a replacement channel at every positive output dimension, via Kraus operators taking input basis vectors to that state vector.",
+      "quantifiers": "For a fixed channel the output matrix sigma is chosen before the universal quantifier over all input matrices X.",
+      "scope_and_credit": "Proposition 1(iii) defines discard-and-prepare for every element of the input algebra and supplies its vanishing-disturbance result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two alternatives may both hold, including in scalar input and output dimensions. The equivalence covers one-dimensional and larger spaces.",
+      "clause": "dichotomy",
+      "conclusion": "The forward implication is necessity of the disjunction. The reverse implication is sufficiency of either alternative.",
+      "definitions": "The two sides are BornRuleExists and the disjunction of the normalized input identity with DiscardPrepare.",
+      "dependencies": "Proposition 1(ii)–(iii) and Theorem 3 give the paper’s proof of sufficiency. The exact Lean equivalence is the pinned TrureTuring result.",
+      "hypotheses": "The equivalence follows the density, CPTP and positive-dimension hypotheses in the scope of the four outer universal variables.",
+      "nonvacuity": "Admissible maximally mixed states and replacement channels realize both sufficient forms. The paper’s qubit example illustrates the obstruction in a different pair.",
+      "quantifiers": "For every positive finite dimension pair and each admissible state and channel, the existential representation is equivalent to the inclusive disjunction.",
+      "scope_and_credit": "Fullwood, Ma and Wu leave general necessity open in §VI after observing the single-qubit input case. The TrureTuring result proves both directions for arbitrary positive finite dimensions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c2b4a1fa30d38c161962a17ac6b3fdbfd0010a0c9b070f3da92ec21f86e20c5c",
+  "repository": "lean4human/L4H-20261210-024738-F4B7-SpatiotemporalBornRuleDichotomy",
+  "reviewer_operation": "site-review-thX5qLnkFZyg-cQ7DBxyEDJZYXVK9-bF5ZKwj5z-vU4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The mathematical clauses of the frozen README cover the dimension and algebra choices, input density, complex linear CPTP channel, all projective outcomes, one common trace-representation matrix, and the two inclusive alternatives in both directions. Section II Definition 1 and Eq. (5) fix the settings and outcome probabilities. Proposition 1(ii)–(iii), Theorem 3 and the §VI closing paragraph give the two directions and the exact division of credit. The row for Eq. (15) preserves a single witness chosen before the projectors. The discard-and-prepare row preserves a fixed output density chosen before quantifying over the full input algebra. The surrounding paper’s uniqueness, Petz comparison and future multi-time discussion have their own coordinates outside the existence dichotomy.",
+  "source_digest": "eab0a0da13847ab491f934c395c526ed307009de9b6b04e59126cf91ab0bd329",
+  "target_id": "proposition"
+}
